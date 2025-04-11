@@ -40,3 +40,8 @@ A large big top tent in the back center of the map. A wide entrance at the front
 ### Gameplay
 This serves as the final boss arena. A heavy enemy will enter into the center, with weak enemies in the risers.
 
+# Bubble Diagram
+I created a bubble diagram in Figma to gain a sense of the space and layout. This helped in establishing a major loop; this is the pathway through from the Carnival Games to the Roller Coaster to the Carousel, and then finally back to the games. Having the loop allows the player to view the locked back area of the game stalls, gain the understanding and interest that there's a way to travel behind here, then later find the key to unlock the backside. Additionally, the Carnival Games were identified as a hub space during this process.
+
+<img width="758" alt="Screenshot 2025-04-10 at 7 19 54 PM" src="https://github.com/user-attachments/assets/b1b6f24a-1959-4d6d-a252-f851a2874a22" />
+
