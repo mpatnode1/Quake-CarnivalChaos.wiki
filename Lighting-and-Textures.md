@@ -14,4 +14,6 @@ Textures were selected based off what would help the conveyance of the theme. Th
 </br><img width="960" alt="textures_punchometer" src="https://github.com/user-attachments/assets/c6ff3d39-dc0e-4162-9854-552527966dd5" /></br>
 </br><img width="960" alt="height_textures" src="https://github.com/user-attachments/assets/a82cb983-8a9d-4e19-abd0-d41f5d963530" /></br>
 
+One technique used was that when floor textures were changed, a transitional texture was added in between. This made it more visually appealing. 
+
 
