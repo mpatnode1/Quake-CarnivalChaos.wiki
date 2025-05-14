@@ -1,3 +1,4 @@
+# Playtesting
 Playtesting was an essential aspect when designing this level to ensure the focus for iteration was going in the right direction and that survey trends were going up with each playtest. This was done through weekly playtesting, following this, players were asked to fill out survey forms to document their thoughts. Based off this feedback, the level was edited.
 
 ## Playtest 1 - April 30th, 2025 </br>
@@ -38,3 +39,9 @@ The highest priority is fixing the issues with the train/rollercoaster and issue
 * The first push button of the game can be moved to the wall opposite of where it is now. This distance from its current position will help with players believing it to be connected to the lift. This movement also means that players who took the dominant pathway will immediately see the button when entering the room. Players who took the secondary pathway are able to get to this button position without feeling like they've backtracked.
 * For the soft lock, the space between the door and the trigger should be increased, so that the area that the player would have to step back from would take more time to cover than the speed of the door.
 * A door should be placed in between the teleport and the enemy that opens once the enemy is killed.
+
+# Data Visualization
+This section shows charts created to visualize the changes in player opinion. As more playtests are conducted, the graphs will be updated. Currently, they demonstrate the change from Playtest 1 to Playtest 2.
+</br>
+<img width="474" alt="Screenshot 2025-05-13 at 9 41 55 PM" src="https://github.com/user-attachments/assets/89f77f74-fc07-427e-bd05-6203c8d0b115" />
+<img width="467" alt="Screenshot 2025-05-13 at 9 41 38 PM" src="https://github.com/user-attachments/assets/9c569ee5-a0c3-45ed-a90d-f0f7b9aa60fd" />
