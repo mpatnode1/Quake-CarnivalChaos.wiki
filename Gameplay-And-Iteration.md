@@ -18,9 +18,29 @@ Once the player is inside the area, it gives them a moment of rest before they c
 
 # Iteration
 One major point that was iterated on was the final encounter. Originally the game ended at the teleport shown below. </br>
+<img width="675" alt="iteration_before2" src="https://github.com/user-attachments/assets/5260f406-a339-440c-ab95-e2922b649665" /></br>
 
 However, after Playtest 1 players found that the map ended too early and never hit high difficulty peaks. Therefore, the choice was made to have the player loop back around to the starting area. This way, the space could be reused while also making use of the already large, more open area. This also made exploration in the area more engaging, because the player was able to see the button that triggers the final boss fight from the very beginning, but unable to reach it. </br>
+This is what the space looked like prior to the addition of the loop. </br>
+<img width="674" alt="iteration_before1" src="https://github.com/user-attachments/assets/30f42d54-e1a1-48fc-b93f-3ca9eb85a943" /></br>
 
-This is what the space looked like prior to the addition of the loop. 
+This is what it looked like after.</br>
+</br><img width="673" alt="iteration_after2" src="https://github.com/user-attachments/assets/a04730ae-5988-488c-b3cc-ce686b223f7f" /></br>
+</br>The player goes through the portal that previously ended the game and teleports to the room pictured above. The player is then able to take a moment to orient themselves after teleporting. Once ready, they can push the button on the wall, which drops the wall pictured below, revealing the final enemy directly across. </br>
+<img width="676" alt="iteration_after3" src="https://github.com/user-attachments/assets/ef399dad-55b7-4c6c-a518-8bb1d47cca75" /></br>
 
-This is what it looked like after.
+</br>Another aspect changed between iterations was the placement of buttons. During playtesting, it was made apparent certain buttons were too far from their corresponding target. Therefore, certain buttons were changed so that the player could see the target while triggering the button. </br>
+</br>Example before</br>
+</br><img width="671" alt="iteration_after1-2" src="https://github.com/user-attachments/assets/cf03d558-44c9-443e-83ae-8d71f2738c03" /> </br>
+
+</br>Example after </br>
+</br><img width="674" alt="iteration_after1-1" src="https://github.com/user-attachments/assets/5df667ab-7145-4283-be58-a554a21ceff1" /></br>'
+
+## Theme Iteration
+As the level progressed, small architectural details were added in order to better convey the theme. For example, one area was intended to be the carnival games section. The blockout alone did not accurately convey this, because the stalls just seemed like typical hallways. So, posters and small games (such as bottle toss in the image below) were added as detail.</br>
+<img width="551" alt="architecture1" src="https://github.com/user-attachments/assets/61a41c65-f5b1-437f-8d76-6913cf92a1c3" /></br>
+
+Textures also significantly helped in demonstrating the intention behind each space. In order to enhance the appearance of these, small changes to brushes were made, such as making posters stick slightly off the wall.</br>
+
+<img width="586" alt="ticketbooth" src="https://github.com/user-attachments/assets/56d7545b-8153-46c8-ba9d-57751dde774a" />
+
