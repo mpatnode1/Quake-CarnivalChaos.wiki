@@ -1,6 +1,7 @@
 [![Gameplay Video](https://img.youtube.com/vi/b1uZkS2lt-0/0.jpg)](https://www.youtube.com/watch?v=b1uZkS2lt-0)</br>
 </br>View walkthrough of level's gameplay here. This video also demonstrates iterations made post play test 1.</br>
 
+# Gameplay
 My process for iteration involved prioritizing both the most game-breaking issues, and secondly the quickest to solve issues. Then, addressing any remaining issues that play testers had noted. Feedback from play test one as well as my own experience watching play testers charged the motivation behind changes made. </br>
 
 An example of something that changed through this was that a loop back around to the beginning area, for a final boss fight, was added. An issue brought up during feedback was that the level felt like it ended on a low note and too quickly. By adding this in, it was a cost effective method (in terms of not creating a completely new area) of providing a final boss fight.
@@ -14,3 +15,12 @@ This was one of the more challenging parts. One issue was getting the enemies to
 Another highlight of this map is the loop back around to the beginning. The bars depicted in this photo can be seen from the first area of the game. This allows players to gain curiosity about the area before they're able to access it. 
 
 Once the player is inside the area, it gives them a moment of rest before they continue. Once the player leaves this area, the final boss spawns. While they aren't inherently aware of this, players still will take a moment, heal and grab the gun, then press the button. Having this section, instead of teleporting them directly into the boss area, allows highs and lows in intensity throughout the map.
+
+# Iteration
+One major point that was iterated on was the final encounter. Originally the game ended at the teleport shown below. </br>
+
+However, after Playtest 1 players found that the map ended too early and never hit high difficulty peaks. Therefore, the choice was made to have the player loop back around to the starting area. This way, the space could be reused while also making use of the already large, more open area. This also made exploration in the area more engaging, because the player was able to see the button that triggers the final boss fight from the very beginning, but unable to reach it. </br>
+
+This is what the space looked like prior to the addition of the loop. 
+
+This is what it looked like after.
